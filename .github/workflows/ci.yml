@@ -38,4 +38,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/${{ github.repository_owner }}/foodrescue:latest
+          tags: ghcr.io/mohit-gautam-2004/foodrescue:latest
